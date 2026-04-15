@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PigeonCoin (PGC)</title>
+<style>
+body{margin:0;font-family:Arial;background:#0f172a;color:#fff}
+header{text-align:center;padding:20px;background:#111827}
+h1{margin:0}
+.section{padding:60px 20px;text-align:center}
+.card{background:#1f2937;margin:20px auto;padding:20px;border-radius:12px;max-width:800px}
+.btn{display:inline-block;padding:12px 24px;background:#f59e0b;color:#000;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:15px}
+footer{text-align:center;padding:20px;background:#111827}
+select{padding:8px;border-radius:6px;margin-top:10px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🐦 PigeonCoin (PGC)</h1>
+<p id="subtitle">More Than a Meme • Social & Tech Driven</p>
+<select onchange="changeLang(this.value)">
+<option value="en">English</option>
+<option value="tr">Türkçe</option>
+</select>
+</header>
+
+<section class="section">
+<h2 id="presaleTitle">🚀 Presale Live</h2>
+<p id="presaleDesc">Get in early and don’t miss the flight!</p>
+<a class="btn" href="https://app.uniswap.org/#/swap?outputCurrency=0xa84415b70b811383fd59d900f3b76e2a4dd3e87e" target="_blank" id="buyBtn">Buy on Uniswap</a>
+</section>
+
+<section class="section">
+<h2 id="visionTitle">📄 Vision</h2>
+<div class="card">
+<p id="visionText">PigeonCoin is a community-driven project combining blockchain technology with social impact.</p>
+</div>
+</section>
+
+<section class="section">
+<h2>📊 Tokenomics</h2>
+<div class="card">
+<p id="tokenText">Total Supply: 100,000,000,000 PGC<br>
+40% Community<br>
+25% Liquidity 🔒<br>
+20% Development<br>
+15% Marketing & Social Fund</p>
+</div>
+</section>
+
+<section class="section">
+<h2>📈 Roadmap</h2>
+<div class="card">
+<p id="roadmapText">Phase 1: Launch<br>
+Phase 2: Uniswap Listing<br>
+Phase 3: Community Growth<br>
+Phase 4: NFT & Social Projects<br>
+Phase 5: Global Expansion</p>
+</div>
+</section>
+
+<section class="section">
+<h2>💻 Contract</h2>
+<div class="card">
+<p>0xa84415b70b811383fd59d900f3b76e2a4dd3e87e</p>
+<a class="btn" href="https://etherscan.io/token/0xa84415b70b811383fd59d900f3b76e2a4dd3e87e" target="_blank">View on Etherscan</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 PigeonCoin</p>
+</footer>
+
+<script>
+function changeLang(lang){
+if(lang==='tr'){
+document.getElementById('subtitle').innerText='Meme’den Fazlası • Sosyal & Teknoloji';
+document.getElementById('presaleTitle').innerText='🚀 Ön Satış Canlı';
+document.getElementById('presaleDesc').innerText='Erken gir, uçuşu kaçırma!';
+document.getElementById('buyBtn').innerText='Uniswap\'tan Satın Al';
+document.getElementById('visionTitle').innerText='📄 Vizyon';
+document.getElementById('visionText').innerText='PigeonCoin, blockchain teknolojisini sosyal fayda ile birleştiren topluluk odaklı bir projedir.';
+document.getElementById('tokenText').innerHTML='Toplam Arz: 100,000,000,000 PGC<br>%40 Topluluk<br>%25 Likidite 🔒<br>%20 Geliştirme<br>%15 Pazarlama & Sosyal Fon';
+document.getElementById('roadmapText').innerHTML='Faz 1: Launch<br>Faz 2: Uniswap<br>Faz 3: Topluluk büyüme<br>Faz 4: NFT & Sosyal projeler<br>Faz 5: Global genişleme';
+}else{
+document.getElementById('subtitle').innerText='More Than a Meme • Social & Tech Driven';
+document.getElementById('presaleTitle').innerText='🚀 Presale Live';
+document.getElementById('presaleDesc').innerText='Get in early and don’t miss the flight!';
+document.getElementById('buyBtn').innerText='Buy on Uniswap';
+document.getElementById('visionTitle').innerText='📄 Vision';
+document.getElementById('visionText').innerText='PigeonCoin is a community-driven project combining blockchain technology with social impact.';
+document.getElementById('tokenText').innerHTML='Total Supply: 100,000,000,000 PGC<br>40% Community<br>25% Liquidity 🔒<br>20% Development<br>15% Marketing & Social Fund';
+document.getElementById('roadmapText').innerHTML='Phase 1: Launch<br>Phase 2: Uniswap Listing<br>Phase 3: Community Growth<br>Phase 4: NFT & Social Projects<br>Phase 5: Global Expansion';
+}
+}
+</script>
+
+</body>
+</html>
